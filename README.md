@@ -747,12 +747,12 @@ Overall, this project highlights practical capabilities in data analysis, Tablea
 
 ---
 
-**Author:** [Your Name]
+**Author:** [vishnu pratap singh]
 
 **Project:** Electric Vehicle (EV) Market Analysis Dashboard
 
 **Visualization Tool:** Tableau
 
-**GitHub Repository:** [Add Repository URL]
+**GitHub Repository:** [https://github.com/vishnu-pratap-singh/EV_Vehicles_Data_Analysis-/edit/main/README.md]
 
 .md]
