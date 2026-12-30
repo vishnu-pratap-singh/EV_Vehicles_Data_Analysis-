@@ -101,7 +101,8 @@ These observations provide a foundation for further market investigation and bus
 
 ## 4.1 Overall EV Market Analysis
 
-**[INSERT IMAGE 1 HERE]**
+<img width="1638" height="870" alt="Capture" src="https://github.com/user-attachments/assets/4f601110-d477-41d9-9402-1551bbc122df" />
+
 
 `Screenshots/overall-dashboard.png`
 
@@ -141,9 +142,10 @@ Further validation is required to understand the reason behind this observation.
 
 ## 4.2 CAFV Eligible Vehicle Analysis
 
-**[INSERT IMAGE 2 HERE]**
 
-`Screenshots/cafv-eligible.png`
+
+<img width="1592" height="834" alt="cafv eligible" src="https://github.com/user-attachments/assets/c29596f9-7b28-4900-b54e-1cfad08adc9b" />
+
 
 ### Dashboard Overview
 
@@ -175,7 +177,8 @@ CAFV segmentation provides a useful perspective for evaluating the composition o
 
 ## 4.3 CAFV Not Eligible Vehicle Analysis
 
-**[INSERT IMAGE 3 HERE]**
+<img width="1592" height="834" alt="cafv not eligible" src="https://github.com/user-attachments/assets/ee223bc8-1e12-4608-9665-1ea9701a3422" />
+
 
 `Screenshots/cafv-not-eligible.png`
 
@@ -210,9 +213,10 @@ A not-eligible classification should not automatically be interpreted as poor ve
 
 ## 4.4 CAFV Unknown Vehicle Analysis
 
-**[INSERT IMAGE 4 HERE]**
+<img width="1579" height="796" alt="CAFV STATUS UNKNOWN" src="https://github.com/user-attachments/assets/a25f73cf-ad3e-49d2-a354-e08e5540ba25" />
 
-`Screenshots/cafv-unknown.png`
+
+
 
 ### Dashboard Overview
 
@@ -248,9 +252,10 @@ Preserving Unknown as a separate category improves analytical transparency.
 
 ## 4.5 PHEV Analysis
 
-**[INSERT IMAGE 5 HERE]**
+<img width="1582" height="814" alt="phev" src="https://github.com/user-attachments/assets/1e478975-9871-46bf-9018-7f68ae61ede5" />
 
-`Screenshots/phev-analysis.png`
+
+
 
 ### Dashboard Overview
 
@@ -286,9 +291,10 @@ Comparisons should use consistent filters and denominators.
 
 ## 4.6 BEV Analysis
 
-**[INSERT IMAGE 6 HERE]**
+<img width="1558" height="793" alt="BEV" src="https://github.com/user-attachments/assets/457df686-862e-4cbf-975d-c9d249ca7bbb" />
 
-`Screenshots/bev-analysis.png`
+
+
 
 ### Dashboard Overview
 
