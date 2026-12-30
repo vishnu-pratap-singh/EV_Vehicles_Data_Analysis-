@@ -358,106 +358,95 @@ The dashboard uses KPI measures to summarize the electric vehicle population and
 | Tableau | Interactive dashboard development and data visualization. |
 | GitHub | Project documentation and version control. |
 
-7. Analytical Methodology
+
+
+
+
+# 7. Analytical Methodology
 
 The project follows an analytical workflow designed to transform raw EV registration data into meaningful business insights.
 
-Step 1: Data Understanding
+### Step 1: Data Understanding
 
 Understand the dataset structure, business context, available fields, and analytical objectives.
 
-Step 2: Data Inspection
+### Step 2: Data Inspection
 
 Examine the dataset for:
 
-Data types.
+- Data types.
+- Missing values.
+- Duplicate records.
+- Category consistency.
+- Model-year distribution.
+- Manufacturer and model information.
 
-Missing values.
-
-Duplicate records.
-
-Category consistency.
-
-Model-year distribution.
-
-Manufacturer and model information.
-
-Step 3: Data Cleaning
+### Step 3: Data Cleaning
 
 Review data quality and address inconsistent or invalid values according to the source data and implemented cleaning rules.
 
-Step 4: Data Transformation
+### Step 4: Data Transformation
 
 Prepare relevant analytical dimensions such as:
 
-Vehicle type.
+- Vehicle type.
+- CAFV eligibility.
+- Manufacturer.
+- Vehicle model.
+- Model year.
+- State.
 
-CAFV eligibility.
-
-Manufacturer.
-
-Vehicle model.
-
-Model year.
-
-State.
-
-Step 5: Missing and Unknown Value Handling
+### Step 5: Missing and Unknown Value Handling
 
 Maintain Unknown CAFV eligibility as a separate category instead of combining it with Eligible or Not Eligible.
 
-Step 6: KPI Development
+### Step 6: KPI Development
 
 Develop the summary measures required for vehicle counts, vehicle-type distribution, eligibility analysis, and average electric range.
 
-Step 7: Data Modelling
+### Step 7: Data Modelling
 
 Establish the required analytical structure and aggregation behavior for the dashboard.
 
-Step 8: Dashboard Development
+### Step 8: Dashboard Development
 
 Create interactive visualizations, including:
 
-KPI cards.
+- KPI cards.
+- Area/line chart.
+- Geographical map.
+- Manufacturer bar chart.
+- CAFV eligibility donut chart.
+- Vehicle model detail table.
 
-Area/line chart.
-
-Geographical map.
-
-Manufacturer bar chart.
-
-CAFV eligibility donut chart.
-
-Vehicle model detail table.
-
-Step 9: Interactive Slicer Implementation
+### Step 9: Interactive Slicer Implementation
 
 Implement dashboard filters for:
 
-CAFV Eligibility.
+- CAFV Eligibility.
+- Vehicle Type.
+- Model.
+- State.
 
-Vehicle Type.
-
-Model.
-
-State.
-
-Step 10: Exploratory Data Analysis
+### Step 10: Exploratory Data Analysis
 
 Explore patterns across model years, manufacturers, models, vehicle categories, and geographical locations.
 
-Step 11: Insight Generation
+### Step 11: Insight Generation
 
 Identify significant observations and separate verified findings from possible explanations.
 
-Step 12: Reporting
+### Step 12: Reporting
 
 Present findings and potential business recommendations through interactive visualizations and analytical documentation.
 
-8. Dashboard Workflow
+---
+
+# 8. Dashboard Workflow
 
 The following workflow represents the high-level analytical process.
 
+```mermaid
 flowchart TD
     A[Raw EV Dataset] --> B[Data Understanding]
     B --> C[Data Cleaning]
@@ -468,297 +457,249 @@ flowchart TD
     G --> H[Exploratory Analysis]
     H --> I[Business Insights]
     I --> J[Final Report]
+```
 
-Workflow Visualization
+### Workflow Visualization
 
-[INSERT WORKFLOW IMAGE HERE]
+**[INSERT WORKFLOW IMAGE HERE]**
 
-Workflow/workflow.png
+`Workflow/workflow.png`
 
-9. Key Analytical Findings & Business Insights
+---
+
+# 9. Key Analytical Findings & Business Insights
 
 The following findings are based on the supplied dashboard observations.
 
-9.1 Model-Year Outlier: 2023
+## 9.1 Model-Year Outlier: 2023
 
-Observation:
+**Observation:**
 
-The overall model-year visualization displays approximately 37.1K vehicles for 2023.
+The overall model-year visualization displays approximately **37.1K vehicles for 2023**.
 
-Analytical Interpretation:
+**Analytical Interpretation:**
 
 The 2023 value represents a notable peak compared with other displayed model years.
 
-Business Implication:
+**Business Implication:**
 
 An unusual increase can influence trend analysis and future market assessments.
 
-Potential Recommendation:
+**Potential Recommendation:**
 
 Investigate the underlying 2023 records, validate the model-year field, and compare the pattern against independent registration data before identifying its cause.
 
-9.2 Geographical Analysis – Western United States
+## 9.2 Geographical Analysis – Western United States
 
-Observation:
+**Observation:**
 
 The geographical dashboard highlights Washington in the western United States.
 
-Analytical Interpretation:
+**Analytical Interpretation:**
 
 The map allows stakeholders to examine the geographical concentration of EV registrations.
 
-Business Implication:
+**Business Implication:**
 
 Geographical distribution can help identify regions for additional market research and charging infrastructure assessments.
 
-Potential Recommendation:
+**Potential Recommendation:**
 
 Compare Washington with other western states using consistent data coverage and appropriate geographical denominators.
 
-9.3 Tesla Model Y Analysis
+## 9.3 Tesla Model Y Analysis
 
-Observation:
+**Observation:**
 
 Tesla Model Y appears prominently in the supplied model-level dashboard.
 
-Analytical Interpretation:
+**Analytical Interpretation:**
 
 The model has a significant visible presence in the selected registration data.
 
-Business Implication:
+**Business Implication:**
 
 Model-level analysis can help stakeholders understand vehicle representation and investigate manufacturer competitiveness.
 
-Potential Recommendation:
+**Potential Recommendation:**
 
 Compare Tesla Model Y with other leading models across model years, states, vehicle categories, and CAFV eligibility.
 
-9.4 CAFV Eligibility Analysis
+## 9.4 CAFV Eligibility Analysis
 
-Observation:
+**Observation:**
 
 The dashboard divides vehicles into three categories:
 
-CAFV Eligible.
+- CAFV Eligible.
+- CAFV Not Eligible.
+- CAFV Unknown.
 
-CAFV Not Eligible.
-
-CAFV Unknown.
-
-Analytical Interpretation:
+**Analytical Interpretation:**
 
 The three categories provide a more transparent view of eligibility classifications.
 
-Business Implication:
+**Business Implication:**
 
 Eligibility segmentation supports policy-related analysis and helps identify records requiring additional validation.
 
-Potential Recommendation:
+**Potential Recommendation:**
 
 Investigate unknown classifications and verify the underlying eligibility rules.
 
-9.5 BEV vs PHEV Analysis
+## 9.5 BEV vs PHEV Analysis
 
-Observation:
+**Observation:**
 
 The dashboard allows independent exploration of BEVs and PHEVs.
 
-Analytical Interpretation:
+**Analytical Interpretation:**
 
 Both technologies can be compared across manufacturers, models, states, and model years.
 
-Business Implication:
+**Business Implication:**
 
 The comparison helps stakeholders understand the composition of the EV population.
 
-Potential Recommendation:
+**Potential Recommendation:**
 
 Use consistent denominators to compare BEV and PHEV distributions and examine differences across geographical segments.
 
-9.6 State-Wise Vehicle Distribution
+## 9.6 State-Wise Vehicle Distribution
 
-Observation:
+**Observation:**
 
 The dashboard includes a geographical map displaying EV registrations by state.
 
-Analytical Interpretation:
+**Analytical Interpretation:**
 
 The visualization makes geographical differences easier to explore.
 
-Business Implication:
+**Business Implication:**
 
 State-level analysis can support regional market research and infrastructure planning.
 
-Potential Recommendation:
+**Potential Recommendation:**
 
 Combine validated registration data with population, charging infrastructure, and market information for more complete geographical analysis.
 
-9.7 Model-Wise Vehicle Distribution
+## 9.7 Model-Wise Vehicle Distribution
 
-Observation:
+**Observation:**
 
 The dashboard provides a Top 10 vehicle model visualization with manufacturer and vehicle-type information.
 
-Analytical Interpretation:
+**Analytical Interpretation:**
 
 The model-level view allows a more detailed understanding of the vehicle population.
 
-Business Implication:
+**Business Implication:**
 
 Model-level analysis can support product benchmarking and market research.
 
-Potential Recommendation:
+**Potential Recommendation:**
 
 Use model and state filters to investigate leading models and compare their geographical distribution.
 
-10. Business Recommendations
+---
 
-Stakeholder
+# 10. Business Recommendations
 
-Recommended Action
-
-EV Manufacturers
-
-Analyze manufacturer and model distribution to understand vehicle representation across geographical markets.
-
-EV Dealers
-
-Explore state-wise and model-wise patterns to support local inventory research.
-
-Market Research Teams
-
-Investigate model-year trends, BEV/PHEV distribution, and unusual observations.
-
-Policymakers
-
-Examine CAFV eligibility categories and investigate unknown classifications before evaluating program reach.
-
-EV Infrastructure Planners
-
-Use state-level distribution as an initial input for identifying areas requiring further charging infrastructure research.
+| Stakeholder | Recommended Action |
+|---|---|
+| EV Manufacturers | Analyze manufacturer and model distribution to understand vehicle representation across geographical markets. |
+| EV Dealers | Explore state-wise and model-wise patterns to support local inventory research. |
+| Market Research Teams | Investigate model-year trends, BEV/PHEV distribution, and unusual observations. |
+| Policymakers | Examine CAFV eligibility categories and investigate unknown classifications before evaluating program reach. |
+| EV Infrastructure Planners | Use state-level distribution as an initial input for identifying areas requiring further charging infrastructure research. |
 
 These recommendations should be validated using additional market, infrastructure, and registration information before operational decisions are made.
 
-11. Final Analytical Report
+---
 
-Executive Summary
+# 11. Final Analytical Report
+
+## Executive Summary
 
 The Electric Vehicle Market Analysis Dashboard provides an interactive overview of EV registrations through manufacturer, model, model-year, geographical, vehicle-type, and CAFV eligibility analysis.
 
 The dashboard enables stakeholders to explore different market segments and identify patterns that may require further investigation.
 
-Major Observations
+## Major Observations
 
-Approximately 37.1K vehicles are displayed for model year 2023 in the overall view.
+- Approximately 37.1K vehicles are displayed for model year 2023 in the overall view.
+- Washington is visibly highlighted in the western United States geographical analysis.
+- Tesla Model Y appears prominently in the model-level visualization.
+- CAFV eligibility is separated into Eligible, Not Eligible, and Unknown.
+- BEV and PHEV segments can be independently analyzed.
+- State-wise and model-wise distributions provide additional market context.
 
-Washington is visibly highlighted in the western United States geographical analysis.
-
-Tesla Model Y appears prominently in the model-level visualization.
-
-CAFV eligibility is separated into Eligible, Not Eligible, and Unknown.
-
-BEV and PHEV segments can be independently analyzed.
-
-State-wise and model-wise distributions provide additional market context.
-
-Market Trends
+## Market Trends
 
 The model-year visualization highlights variations in recorded vehicle counts over time.
 
 The 2023 peak is an important observation that should be validated before any causal explanation is proposed.
 
-CAFV Eligibility Findings
+## CAFV Eligibility Findings
 
 The dashboard distinguishes between known eligibility classifications and unknown records.
 
 This separation helps stakeholders understand the distribution of eligibility status without incorrectly treating unknown records as known outcomes.
 
-BEV and PHEV Comparison
+## BEV and PHEV Comparison
 
 The dashboard supports independent exploration of fully electric and plug-in hybrid vehicle populations.
 
 A detailed comparison can help stakeholders understand differences in manufacturer, model, model-year, and geographical representation.
 
-Geographical Findings
+## Geographical Findings
 
 The geographical view provides a state-level overview and highlights Washington in the western United States.
 
 Further analysis is necessary to validate geographical patterns and compare states using consistent denominators.
 
-Strategic Recommendations
+## Strategic Recommendations
 
-Validate unusual model-year observations.
+1. Validate unusual model-year observations.
+2. Investigate unknown CAFV classifications.
+3. Compare BEV and PHEV distributions using consistent measures.
+4. Explore geographical differences across states.
+5. Investigate prominent models such as Tesla Model Y.
+6. Combine registration data with additional market information for deeper analysis.
 
-Investigate unknown CAFV classifications.
+## Limitations and Further Investigation
 
-Compare BEV and PHEV distributions using consistent measures.
+- Registration counts do not necessarily represent total vehicle sales or active vehicles.
+- The reason for the 2023 model-year peak is not established.
+- Unknown CAFV records require further data-quality investigation.
+- Geographical findings depend on the coverage and accuracy of the source data.
+- Additional datasets are required to evaluate charging infrastructure, consumer demand, and policy effectiveness.
 
-Explore geographical differences across states.
+---
 
-Investigate prominent models such as Tesla Model Y.
-
-Combine registration data with additional market information for deeper analysis.
-
-Limitations and Further Investigation
-
-Registration counts do not necessarily represent total vehicle sales or active vehicles.
-
-The reason for the 2023 model-year peak is not established.
-
-Unknown CAFV records require further data-quality investigation.
-
-Geographical findings depend on the coverage and accuracy of the source data.
-
-Additional datasets are required to evaluate charging infrastructure, consumer demand, and policy effectiveness.
-
-12. Project Learnings & Skills Demonstrated
+# 12. Project Learnings & Skills Demonstrated
 
 This project demonstrates practical analytical and business intelligence capabilities.
 
-Skill
+| Skill | Application |
+|---|---|
+| Data Understanding | Understanding dataset structure and business context. |
+| Data Cleaning | Reviewing data quality and inconsistent classifications. |
+| Exploratory Data Analysis | Investigating patterns across multiple dimensions. |
+| KPI Development | Designing measures for vehicle distribution and segment analysis. |
+| Tableau | Developing interactive dashboards and visualizations. |
+| Data Visualization | Presenting geographical, temporal, and categorical insights. |
+| Business Intelligence | Translating analytical observations into business questions. |
+| Analytical Storytelling | Communicating observations, interpretations, and recommendations. |
+| Data-Driven Decision Making | Supporting further market investigation through interactive analysis. |
 
-Application
+---
 
-Data Understanding
-
-Understanding dataset structure and business context.
-
-Data Cleaning
-
-Reviewing data quality and inconsistent classifications.
-
-Exploratory Data Analysis
-
-Investigating patterns across multiple dimensions.
-
-KPI Development
-
-Designing measures for vehicle distribution and segment analysis.
-
-Tableau
-
-Developing interactive dashboards and visualizations.
-
-Data Visualization
-
-Presenting geographical, temporal, and categorical insights.
-
-Business Intelligence
-
-Translating analytical observations into business questions.
-
-Analytical Storytelling
-
-Communicating observations, interpretations, and recommendations.
-
-Data-Driven Decision Making
-
-Supporting further market investigation through interactive analysis.
-
-13. Repository Structure
+# 13. Repository Structure
 
 The following is a suggested GitHub repository structure. Update it according to the actual files available in the project.
 
+```text
 EV-Market-Analysis/
 │
 ├── README.md
@@ -782,12 +723,15 @@ EV-Market-Analysis/
 │
 └── Reports/
     └── EV-analysis-report.pdf
+```
 
 Only include files that actually exist and are appropriate to share.
 
-14. Conclusion
+---
 
-The Electric Vehicle (EV) Market Analysis Dashboard demonstrates how raw vehicle registration data can be transformed into meaningful business intelligence.
+# 14. Conclusion
+
+The **Electric Vehicle (EV) Market Analysis Dashboard** demonstrates how raw vehicle registration data can be transformed into meaningful business intelligence.
 
 By combining KPI analysis, vehicle classification, CAFV eligibility, manufacturer performance, model-level analysis, model-year trends, and geographical visualization, the dashboard provides stakeholders with an interactive environment for exploring the EV market.
 
@@ -795,14 +739,20 @@ The project also demonstrates the importance of analytical discipline: identifyi
 
 Overall, this project highlights practical capabilities in data analysis, Tableau visualization, KPI development, exploratory data analysis, business intelligence, and analytical storytelling.
 
-Project Keywords
+---
 
-Electric Vehicle Analysis · EV Market Analysis · Tableau Dashboard · Data Analytics · Business Intelligence · Exploratory Data Analysis · KPI Development · BEV · PHEV · CAFV Eligibility · Geographical Analysis · Data Visualization · Market Research
+## Project Keywords
 
-Author: [vishnu pratap singh]
+`Electric Vehicle Analysis` · `EV Market Analysis` · `Tableau Dashboard` · `Data Analytics` · `Business Intelligence` · `Exploratory Data Analysis` · `KPI Development` · `BEV` · `PHEV` · `CAFV Eligibility` · `Geographical Analysis` · `Data Visualization` · `Market Research`
 
-Project: Electric Vehicle (EV) Market Analysis Dashboard
+---
 
-Visualization Tool: Tableau
+**Author:** [Your Name]
 
-GitHub Repository: [https://github.com/vishnu-pratap-singh/EV_Vehicles_Data_Analysis-/edit/main/README.md]
+**Project:** Electric Vehicle (EV) Market Analysis Dashboard
+
+**Visualization Tool:** Tableau
+
+**GitHub Repository:** [Add Repository URL]
+
+.md]
