@@ -10,6 +10,8 @@ An interactive Tableau dashboard designed to analyze EV market distribution, veh
 ![GitHub](https://img.shields.io/badge/Platform-GitHub-black?logo=github)
 
 ---
+### DOWNLOAD DATASET AND PROJECT 
+https://drive.google.com/file/d/1Wab7zAU7vQYGwYMd_v6j1EyB7Z4bUqPs/view?usp=drive_link
 
 ## 1. Project Overview
 
