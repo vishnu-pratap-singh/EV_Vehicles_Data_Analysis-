@@ -101,7 +101,8 @@ These observations provide a foundation for further market investigation and bus
 
 ## 4.1 Overall EV Market Analysis
 
-<img width="1638" height="870" alt="Capture" src="https://github.com/user-attachments/assets/4f601110-d477-41d9-9402-1551bbc122df" />
+<img width="1592" height="836" alt="overall" src="https://github.com/user-attachments/assets/82a4490d-4836-476e-bb11-1abcc3c66c25" />
+
 
 
 `Screenshots/overall-dashboard.png`
